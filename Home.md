@@ -1,1 +1,1 @@
-Welcome to the SeqDesign wiki!
+Welcome to the RNASeqDesign wiki!
